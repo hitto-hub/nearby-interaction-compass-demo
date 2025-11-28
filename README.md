@@ -19,7 +19,7 @@ iOSのNearby Interaction（UWB）を使用して、近くにいる相手の方�
 
 1. このリポジトリをクローン
    ```bash
-   git clone https://github.com/yourname/nbi-arrow-demo.git
+   git clone https://github.com/hitto-hub/nearby-interaction-compass-demo.git
    cd nbi-arrow-demo
 
 2.	Xcode 16 以降で nbi.xcodeproj（または .xcworkspace）を開く
