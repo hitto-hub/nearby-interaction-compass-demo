@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>NSNearbyInteractionUsageDescription</key>
+    <string>近くのiPhoneの方向と距離を表示するために使用します。</string>
+    <key>NSLocalNetworkUsageDescription</key>
+    <string>近くのiPhoneと通信するためにローカルネットワークを使用します。</string>
+    <key>NSCameraUsageDescription</key>
+    <string>相手のiPhoneの方向を正確に検出するために使用します。</string>
+    <key>NSBonjourServices</key>
+    <array>
+        <string>_niarrow._tcp</string>
+    </array>
+</dict>
+</plist>
